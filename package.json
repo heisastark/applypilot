@@ -1,0 +1,30 @@
+{
+  "name": "applypilot-chrome-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight Manifest V3 Chrome Extension that automates finding, filling, logging, and applying to LinkedIn Easy Apply jobs using Gemini AI.",
+  "type": "module",
+  "scripts": {
+    "build": "npm run typecheck && npm run build:app && npm run build:content",
+    "build:app": "vite build --config vite.config.ts",
+    "build:content": "vite build --config vite.content.config.ts",
+    "typecheck": "tsc --noEmit",
+    "dev": "vite build --watch --config vite.config.ts",
+    "generate:icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/chrome": "^0.0.321",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
